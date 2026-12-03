@@ -1630,5 +1630,22 @@ html {
 
     .carousel-stage {
         padding: 0.75rem;
+        aspect-ratio: 1 / 1;
     }
+
+    .carousel-stage-flat {
+        padding: 0;
+    }
+}
+
+/* Screenshots that already carry their own cream page and caption */
+.carousel-stage-flat {
+    padding: 0;
+    overflow: hidden;
+}
+
+.carousel-single .carousel-stage-flat img {
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
 }
