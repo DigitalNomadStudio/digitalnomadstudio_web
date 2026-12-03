@@ -1584,3 +1584,51 @@ html {
         display: none;
     }
 }
+
+/* One slide at a time, on a stage that fits wide and tall screenshots */
+.carousel-single .carousel-slide {
+    flex-basis: 100%;
+    min-width: 0;
+}
+
+.carousel-stage {
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 7 / 5;
+    padding: 1.25rem;
+    border-radius: 18px;
+    background: #f5f4f0;
+    border: 1px solid var(--border-color);
+}
+
+.carousel-single .carousel-slide img {
+    width: auto;
+    min-width: 0;
+    min-height: 0;
+    max-width: 100%;
+    max-height: 100%;
+    border-radius: 14px;
+    border: 1px solid #e4e1d8;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+
+.carousel-single .carousel-slide figcaption {
+    text-align: center;
+}
+
+.carousel-single .carousel-btn {
+    top: calc(50% - 2.5rem);
+}
+
+@media (max-width: 768px) {
+    .carousel-single .carousel-slide {
+        flex-basis: 100%;
+    }
+
+    .carousel-stage {
+        padding: 0.75rem;
+    }
+}
