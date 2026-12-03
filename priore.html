@@ -124,6 +124,91 @@
                         <p>Tick things off, carry the rest forward and wrap up the day in a minute. When something new comes up, Prioré helps you find the room for it.</p>
                     </div>
 
+                    <!-- Screens Carousel -->
+                    <div class="content-section">
+                        <h2>Three Looks, Every Screen</h2>
+                        <p>Choose calm Prioré, playful Toy Box or bold Riso Print, each in light and dark with a matching app icon. Scroll through to look around.</p>
+                        <div class="carousel" id="prioreCarousel" role="region" aria-roledescription="carousel" aria-label="Prioré screens">
+                            <button type="button" class="carousel-btn carousel-prev" aria-label="Previous screens">&#8249;</button>
+                            <ul class="carousel-track" tabindex="0">
+                            <li class="carousel-slide">
+                                <figure>
+                                    <img src="priore-shots/today-priore.jpg" width="540" height="1173" decoding="async" alt="Prioré on iPhone: Today in Prioré. The calm look, with today's tasks and appointments on one timeline">
+                                    <figcaption><strong>Today in Prioré</strong>The calm look, with today's tasks and appointments on one timeline</figcaption>
+                                </figure>
+                            </li>
+                            <li class="carousel-slide">
+                                <figure>
+                                    <img src="priore-shots/today-toybox.jpg" width="540" height="1173" decoding="async" alt="Prioré on iPhone: Today in Toy Box. The playful look, with colour and hand-drawn icons">
+                                    <figcaption><strong>Today in Toy Box</strong>The playful look, with colour and hand-drawn icons</figcaption>
+                                </figure>
+                            </li>
+                            <li class="carousel-slide">
+                                <figure>
+                                    <img src="priore-shots/today-riso.jpg" width="540" height="1173" decoding="async" alt="Prioré on iPhone: Today in Riso Print. The bold look, inspired by risograph printing">
+                                    <figcaption><strong>Today in Riso Print</strong>The bold look, inspired by risograph printing</figcaption>
+                                </figure>
+                            </li>
+                            <li class="carousel-slide">
+                                <figure>
+                                    <img src="priore-shots/home-toybox.jpg" width="540" height="1173" loading="lazy" decoding="async" alt="Prioré on iPhone: Home in Toy Box. How many things are left today, plus your Inbox, Upcoming and Done">
+                                    <figcaption><strong>Home in Toy Box</strong>How many things are left today, plus your Inbox, Upcoming and Done</figcaption>
+                                </figure>
+                            </li>
+                            <li class="carousel-slide">
+                                <figure>
+                                    <img src="priore-shots/week-riso.jpg" width="540" height="1173" loading="lazy" decoding="async" alt="Prioré on iPhone: The week in Riso Print. The days ahead at a glance, with what still needs a time">
+                                    <figcaption><strong>The week in Riso Print</strong>The days ahead at a glance, with what still needs a time</figcaption>
+                                </figure>
+                            </li>
+                            <li class="carousel-slide">
+                                <figure>
+                                    <img src="priore-shots/room.jpg" width="540" height="1173" loading="lazy" decoding="async" alt="Prioré on iPhone: Make Room. Find a time for something new, and see what would move">
+                                    <figcaption><strong>Make Room</strong>Find a time for something new, and see what would move</figcaption>
+                                </figure>
+                            </li>
+                            <li class="carousel-slide">
+                                <figure>
+                                    <img src="priore-shots/talk.jpg" width="540" height="1173" loading="lazy" decoding="async" alt="Prioré on iPhone: Talk to add. Say a few things at once and Prioré turns them into separate tasks">
+                                    <figcaption><strong>Talk to add</strong>Say a few things at once and Prioré turns them into separate tasks</figcaption>
+                                </figure>
+                            </li>
+                            <li class="carousel-slide">
+                                <figure>
+                                    <img src="priore-shots/focus.jpg" width="540" height="1173" loading="lazy" decoding="async" alt="Prioré on iPhone: Focus. A focus round on one task, with the timer on your Lock Screen">
+                                    <figcaption><strong>Focus</strong>A focus round on one task, with the timer on your Lock Screen</figcaption>
+                                </figure>
+                            </li>
+                            <li class="carousel-slide">
+                                <figure>
+                                    <img src="priore-shots/board.jpg" width="540" height="1173" loading="lazy" decoding="async" alt="Prioré on iPhone: Boards. Move tasks from To do to Doing to Done">
+                                    <figcaption><strong>Boards</strong>Move tasks from To do to Doing to Done</figcaption>
+                                </figure>
+                            </li>
+                            <li class="carousel-slide">
+                                <figure>
+                                    <img src="priore-shots/desk.jpg" width="540" height="1173" loading="lazy" decoding="async" alt="Prioré on iPhone: Desk mode. A clock and agenda you can read from across the room">
+                                    <figcaption><strong>Desk mode</strong>A clock and agenda you can read from across the room</figcaption>
+                                </figure>
+                            </li>
+                            <li class="carousel-slide">
+                                <figure>
+                                    <img src="priore-shots/templates.jpg" width="540" height="1173" loading="lazy" decoding="async" alt="Prioré on iPhone: Templates. Packing, groceries, moving house and more, ready in seconds">
+                                    <figcaption><strong>Templates</strong>Packing, groceries, moving house and more, ready in seconds</figcaption>
+                                </figure>
+                            </li>
+                            <li class="carousel-slide">
+                                <figure>
+                                    <img src="priore-shots/month.jpg" width="540" height="1173" loading="lazy" decoding="async" alt="Prioré on iPhone: The month ahead. Drag what has no time yet straight onto a day">
+                                    <figcaption><strong>The month ahead</strong>Drag what has no time yet straight onto a day</figcaption>
+                                </figure>
+                            </li>
+                            </ul>
+                            <button type="button" class="carousel-btn carousel-next" aria-label="Next screens">&#8250;</button>
+                        </div>
+                        <div class="carousel-dots" id="prioreCarouselDots"></div>
+                    </div>
+
                     <!-- Features Section -->
                     <div class="content-section">
                         <h2>What It Does</h2>
@@ -237,6 +322,70 @@
                 document.body.style.overflow = '';
             });
         });
+    </script>
+    <script>
+        // Screens carousel: native scroll-snap, arrows and dots move one slide at a time.
+        (function () {
+            const root = document.getElementById('prioreCarousel');
+            if (!root) return;
+            const track = root.querySelector('.carousel-track');
+            const slides = Array.from(track.children);
+            const prev = root.querySelector('.carousel-prev');
+            const next = root.querySelector('.carousel-next');
+            const dotsBox = document.getElementById('prioreCarouselDots');
+            const maxScroll = () => track.scrollWidth - track.clientWidth;
+            const offset = (i) => slides[i].offsetLeft - slides[0].offsetLeft;
+            // Positions are the slides that can sit at the left edge; one within half a slide of the end counts as the end.
+            const positions = () => {
+                const max = maxScroll();
+                let n = 1;
+                while (n < slides.length && offset(n) < max - offset(1) / 2) n++;
+                return n + (n < slides.length ? 1 : 0);
+            };
+            const target = (i) => (i >= positions() - 1 ? maxScroll() : offset(Math.max(0, i)));
+            const current = () => {
+                const count = positions();
+                if (track.scrollLeft >= maxScroll() - 2) return count - 1;
+                let best = 0;
+                for (let i = 1; i < count; i++) {
+                    if (Math.abs(target(i) - track.scrollLeft) < Math.abs(target(best) - track.scrollLeft)) best = i;
+                }
+                return best;
+            };
+            const goTo = (i) => track.scrollTo({ left: target(Math.min(i, positions() - 1)), behavior: 'smooth' });
+            let dots = [];
+            const buildDots = () => {
+                const count = positions();
+                if (dots.length === count) return;
+                dotsBox.textContent = '';
+                dots = Array.from({ length: count }, (_, i) => {
+                    const dot = document.createElement('button');
+                    dot.type = 'button';
+                    dot.className = 'carousel-dot';
+                    dot.setAttribute('aria-label', 'Go to screen ' + (i + 1));
+                    dot.addEventListener('click', () => goTo(i));
+                    dotsBox.appendChild(dot);
+                    return dot;
+                });
+            };
+            const update = () => {
+                buildDots();
+                const i = current();
+                dots.forEach((d, n) => d.setAttribute('aria-current', n === i ? 'true' : 'false'));
+                prev.disabled = track.scrollLeft <= 2;
+                next.disabled = track.scrollLeft >= maxScroll() - 2;
+            };
+            prev.addEventListener('click', () => goTo(current() - 1));
+            next.addEventListener('click', () => goTo(current() + 1));
+            track.addEventListener('keydown', (e) => {
+                if (e.key === 'ArrowRight') { e.preventDefault(); goTo(current() + 1); }
+                if (e.key === 'ArrowLeft') { e.preventDefault(); goTo(current() - 1); }
+            });
+            let raf = 0;
+            track.addEventListener('scroll', () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(update); }, { passive: true });
+            window.addEventListener('resize', update);
+            update();
+        })();
     </script>
     <script src="chat-config.js" defer></script>
     <script src="chat-widget.js" defer></script>
